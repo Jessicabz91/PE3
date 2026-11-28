@@ -110,7 +110,7 @@ except Exception as exc:
 
 NOMBRES = {
     "Edad materna": "Edad materna (años)",
-    "Nuliparidad": "Nuliparidad (sin partos previos)",
+    "Nuliparidad": "Nuliparidad",
     "Antecedente de preeclampsia": "Antecedente de preeclampsia",
     "Hipertensión arterial crónica": "Hipertensión arterial crónica",
     "Diabetes mellitus": "Diabetes mellitus",
