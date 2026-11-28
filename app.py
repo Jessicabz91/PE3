@@ -217,12 +217,11 @@ with st.sidebar:
         label_visibility="collapsed",
     )
     st.divider()
-    st.markdown('<div class="brand-sub">Propuesta 2B<br>Investigación doctoral · IPN</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand-sub">Modelo predictivo</div>', unsafe_allow_html=True)
 
 st.markdown(
     """
     <div class="topline">
-      <div class="eyebrow">INVESTIGACIÓN DOCTORAL · BIOTECNOLOGÍA</div>
       <div class="headline">Predicción temprana de preeclampsia</div>
       <p class="subtitle">PREMIA-ML · LASSO + Random Forest · Características clínicas maternas</p>
     </div>
